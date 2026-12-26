@@ -167,7 +167,7 @@ The watchdog is standalone (stdlib only) and reads the same `coordinator.db` the
 
 ## License
 
-GPLv3. Commercial products may ship the coordinator as an unmodified subprocess. Forks that add proprietary features must open-source those modifications.
+MIT. See [LICENSE](LICENSE).
 
 ---
 
